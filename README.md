@@ -1,6 +1,6 @@
 # Nederlandse Claude-skills
 
-120 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
+121 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
 
 Nieuw bij skills? Lees eerst [wat Claude-skills zijn](https://theseo.nl/wat-zijn-claude-skills/) op theseo.nl. De volledige bibliotheek met uitlegpagina's staat op [theseo.nl/skills](https://theseo.nl/skills/).
 
@@ -11,14 +11,14 @@ Nieuw bij skills? Lees eerst [wat Claude-skills zijn](https://theseo.nl/wat-zijn
 Er bestaat geen installatieknop en dat is goed nieuws: installeren is niets meer dan de skillmap op de juiste plek zetten. Er zijn twee juiste plekken. De map `~/.claude/skills/` in je thuismap geldt voor alles wat je op die computer doet; de map `.claude/skills/` binnen een project geldt alleen daar en reist mee met de repository.
 
 ```bash
-git clone https://github.com/GEBRUIKER/claude-skills-nederlands.git
+git clone https://github.com/GianlucaNaarden/claude-skills-nederlands.git
 cp -r claude-skills-nederlands/skills/ai-offerte-schrijver ~/.claude/skills/
 ```
 
 Of met de skills-CLI van de open standaard, die dit hele proces voor je doet:
 
 ```bash
-npx skills add GEBRUIKER/claude-skills-nederlands
+npx skills add GianlucaNaarden/claude-skills-nederlands
 ```
 
 Na installatie hoef je een skill meestal niet aan te roepen: Claude leest bij de start van een sessie de beschrijvingen van al je skills en zet de juiste in zodra je vraag bij het onderwerp past. Wil je zeker weten dat een specifieke skill draait, typ dan een schuine streep gevolgd door de skillnaam, bijvoorbeeld `/ai-offerte-schrijver`. Die naam is exact de mapnaam. Let op dat er geen extra map om de skill heen zit: `SKILL.md` moet direct in de skillmap staan.
@@ -197,6 +197,7 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | Skill | Wat hij doet | Uitleg |
 |---|---|---|
 | [ai-fogg-gedragsmodel-coach](skills/ai-fogg-gedragsmodel-coach/) | Ontwerpt gedrag met de formule B = MAP van BJ Fogg | [pagina](https://theseo.nl/ai-en-automatisatie/ai-fogg-gedragsmodel-coach-skill-voor-claude/) |
+| [ai-east-framework-gedragscoach](skills/ai-east-framework-gedragscoach/SKILL.md) | Maakt gewenst gedrag makkelijker, aantrekkelijker, socialer en beter getimed (EAST, Behavioural Insights Team) | [uitleg](https://theseo.nl/ai-en-automatisatie/ai-east-framework-gedragscoach-skill-voor-claude/) |
 | [ai-geweldloze-communicatie-coach](skills/ai-geweldloze-communicatie-coach/) | Herschrijft lastige boodschappen volgens Rosenberg | [pagina](https://theseo.nl/ai-en-automatisatie/ai-geweldloze-communicatie-coach-skill-voor-claude/) |
 | [ai-kotter-verandercoach](skills/ai-kotter-verandercoach/) | Begeleidt verandering langs de acht stappen van Kotter | [pagina](https://theseo.nl/ai-en-automatisatie/ai-kotter-verandercoach-skill-voor-claude/) |
 | [ai-radical-candor-coach](skills/ai-radical-candor-coach/) | Helpt eerlijke, directe feedback geven volgens Kim Scott | [pagina](https://theseo.nl/ai-en-automatisatie/ai-radical-candor-coach-skill-voor-claude/) |
