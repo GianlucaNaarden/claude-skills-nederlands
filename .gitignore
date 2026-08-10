@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Tijdelijke bestanden
+*.tmp
+*.bak
+
+# Intern werkdocument voor de publicatie, gaat niet mee naar GitHub
+PUBLICATIE.md
