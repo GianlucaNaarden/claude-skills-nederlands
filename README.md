@@ -69,11 +69,11 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 |---|---|---|
 | [ai-grow-coach](skills/ai-grow-coach/) | Voert een coachgesprek langs Goal, Reality, Options en Will | [pagina](https://theseo.nl/ai-en-automatisatie/ai-grow-coach-skill-voor-claude/) |
 | [ai-ikigai-coach](skills/ai-ikigai-coach/) | Zoekt richting via de vier ikigai-vragen over talent, plezier, behoefte en beloning | [pagina](https://theseo.nl/ai-en-automatisatie/ai-ikigai-coach-skill-voor-claude/) |
-| [ai-johari-window-skill-voor-claude](skills/ai-johari-window-skill-voor-claude/) | Verkleint blinde vlekken en vergroot je open arena met het Johari-venster | [pagina](https://theseo.nl/ai-en-automatisatie/ai-johari-window-skill-voor-claude/) |
+| [ai-johari-window](skills/ai-johari-window/) | Verkleint blinde vlekken en vergroot je open arena met het Johari-venster | [pagina](https://theseo.nl/ai-en-automatisatie/ai-johari-window-skill-voor-claude/) |
 | [ai-maslow-piramide-coach](skills/ai-maslow-piramide-coach/) | Analyseert motivatie en behoeften via de piramide van Maslow | [pagina](https://theseo.nl/ai-en-automatisatie/ai-maslow-piramide-coach-skill-voor-claude/) |
 | [ai-perma-model-coach](skills/ai-perma-model-coach/) | Analyseert welzijn op de vijf PERMA-dimensies van Seligman | [pagina](https://theseo.nl/ai-en-automatisatie/ai-perma-model-coach-skill-voor-claude/) |
 | [ai-stoicijnse-coach](skills/ai-stoicijnse-coach/) | Past stoicijnse filosofie toe op moderne dilemma's en stress | [pagina](https://theseo.nl/ai-en-automatisatie/ai-stoicijnse-coach-skill-voor-claude/) |
-| [star-methode-coach](skills/star-methode-coach/) | Structureert elke ervaring als een overtuigend STAR-verhaal | [pagina](https://theseo.nl/ai-en-automatisatie/ai-star-methode-coach-skill-voor-claude/) |
+| [ai-star-methode-coach](skills/ai-star-methode-coach/) | Structureert elke ervaring als een overtuigend STAR-verhaal | [pagina](https://theseo.nl/ai-en-automatisatie/ai-star-methode-coach-skill-voor-claude/) |
 
 ### Doelen en planning
 
@@ -184,7 +184,7 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | [ai-blue-ocean-strategie-coach](skills/ai-blue-ocean-strategie-coach/) | Zoekt onbetwiste marktruimte met Strategy Canvas en ERRC-grid | [pagina](https://theseo.nl/ai-en-automatisatie/ai-blue-ocean-strategie-coach-skill-voor-claude/) |
 | [ai-golden-circle-coach](skills/ai-golden-circle-coach/) | Bouwt waarom, hoe en wat in die volgorde uit volgens Sinek | [pagina](https://theseo.nl/ai-en-automatisatie/ai-golden-circle-coach-skill-voor-claude/) |
 | [ai-hedgehog-concept-coach](skills/ai-hedgehog-concept-coach/) | Zoekt de doorsnede van passie, talent en verdienmodel volgens Collins | [pagina](https://theseo.nl/ai-en-automatisatie/ai-hedgehog-concept-coach-skill-voor-claude/) |
-| [ai-mckinsey-7s-framework](skills/ai-mckinsey-7s-framework/) | Diagnosticeert organisatie-alignment via de zeven S'en | [pagina](https://theseo.nl/ai-en-automatisatie/ai-mckinsey-7s-framework-skill-voor-claude/) |
+| [ai-mckinsey-7s-analist](skills/ai-mckinsey-7s-analist/) | Diagnosticeert organisatie-alignment via de zeven S'en | [pagina](https://theseo.nl/ai-en-automatisatie/ai-mckinsey-7s-framework-skill-voor-claude/) |
 | [pestel-analist](skills/pestel-analist/) | Brengt de zes externe macrokrachten rond je markt in kaart | [pagina](https://theseo.nl/ai-en-automatisatie/ai-pestel-analist-skill-voor-claude/) |
 | [ai-porter-five-forces-analist](skills/ai-porter-five-forces-analist/) | Voert een complete vijfkrachtenanalyse van Porter uit | [pagina](https://theseo.nl/ai-en-automatisatie/ai-porter-five-forces-analist-skill-voor-claude/) |
 | [ai-strategisch-denken](skills/ai-strategisch-denken/) | Zet een vaag vraagstuk om in een besliskader met actieplan | [pagina](https://theseo.nl/ai-en-automatisatie/ai-strategisch-denken-skill-voor-claude/) |

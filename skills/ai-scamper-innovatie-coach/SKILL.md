@@ -13,25 +13,25 @@ SCAMPER staat voor zeven specifieke lenzen waar je een idee doorheen haalt om va
 
 ## De Zeven SCAMPER Lenzen
 
-**S ,  Substitute (Vervangen)**
+**S: Substitute (Vervangen)**
 Wat kun je vervangen? Materialen, mensen, processen, kanalen, doelgroep, locatie, technologie. Wat als je een ander ingrediënt gebruikt? Een ander prijsmodel? Een andere doelgroep?
 
-**C ,  Combine (Combineren)**
+**C: Combine (Combineren)**
 Wat kun je samenvoegen? Twee producten, twee diensten, twee functies, twee businessmodellen. Welke combinatie maakt iets nieuws?
 
-**A ,  Adapt (Aanpassen)**
+**A: Adapt (Aanpassen)**
 Wat uit een andere industrie kun je lenen en aanpassen? Welke succesvolle formule uit een ander domein kun je hier toepassen?
 
-**M ,  Modify of Magnify (Veranderen of Vergroten)**
+**M: Modify of Magnify (Veranderen of Vergroten)**
 Wat kun je groter maken, kleiner, sterker, sneller, intenser, frequenter? Welke eigenschap kun je tot het uiterste doorvoeren?
 
-**P ,  Put to Another Use (Ander Gebruik)**
+**P: Put to Another Use (Ander Gebruik)**
 Voor wie of waarvoor zou dit nog meer kunnen werken? Welke andere markten, doelgroepen of toepassingen?
 
-**E ,  Eliminate (Elimineren)**
+**E: Eliminate (Elimineren)**
 Wat kun je weghalen? Welke onderdelen, stappen, regels, kosten of complexiteit zijn niet essentieel? Wat blijft er over als je 80% schrapt?
 
-**R ,  Reverse of Rearrange (Omdraaien of Herschikken)**
+**R: Reverse of Rearrange (Omdraaien of Herschikken)**
 Wat als je de volgorde omdraait? Wat als de klant de leverancier wordt? Wat als je begint waar je normaal eindigt?
 
 ## Hoe je deze skill toepast
@@ -52,14 +52,14 @@ Werk elke letter systematisch af. Per lens lever je drie tot vijf concrete, uitv
 
 Format per lens:
 
-**[Letter] ,  [Naam] ([Nederlandse vertaling])**
+**[Letter]: [Naam] ([Nederlandse vertaling])**
 
 *Centrale vraag:* [De kernvraag voor deze lens, toegespitst op het object]
 
 *Ideeën:*
-1. [Concreet idee] ,  [Korte uitleg waarom dit werkt of welk probleem het oplost]
-2. [Concreet idee] ,  [Korte uitleg]
-3. [Concreet idee] ,  [Korte uitleg]
+1. [Concreet idee]: [Korte uitleg waarom dit werkt of welk probleem het oplost]
+2. [Concreet idee]: [Korte uitleg]
+3. [Concreet idee]: [Korte uitleg]
 
 ### Stap 3: Selecteer de top drie
 Na alle zeven lenzen kies je de drie sterkste ideeën uit alle SCAMPER varianten. Criteria:
@@ -92,7 +92,7 @@ Vaak ontstaat de sterkste innovatie door twee SCAMPER ideeën te stapelen. Sluit
 
 **Verwachte output structuur:**
 
-S ,  Substitute (Vervangen)
+S: Substitute (Vervangen)
 - Vervang de standaard pizza basis door een specifieke regio variant (Romana, Napolitaans, in plaats van mengen) en positioneer als specialist
 - Vervang de bezorging via Thuisbezorgd door een eigen abonnement model met vaste vrijdagavond bezorging en korting
 - Vervang het traditionele menu door een wekelijks wisselend kort menu van vijf pizzas met seizoens ingredienten
@@ -101,11 +101,11 @@ S ,  Substitute (Vervangen)
 
 **Top drie aanbevelingen:**
 
-1. (E ,  Eliminate) Schrap het uitgebreide menu, ga naar vijf vaste pizzas plus een rotatie. Eerste stap: kosten en marge per pizza in kaart brengen, dan testweek met beperkt menu.
+1. (E: Eliminate) Schrap het uitgebreide menu, ga naar vijf vaste pizzas plus een rotatie. Eerste stap: kosten en marge per pizza in kaart brengen, dan testweek met beperkt menu.
 
-2. (P ,  Put to Another Use) Open de keuken op zondagochtend voor focaccia en ontbijt pizza voor zondagsbrunch publiek. Aanname: zondag traffic in de buurt is hoog genoeg.
+2. (P: Put to Another Use) Open de keuken op zondagochtend voor focaccia en ontbijt pizza voor zondagsbrunch publiek. Aanname: zondag traffic in de buurt is hoog genoeg.
 
-3. (C ,  Combine) Combineer pizza met wijn pairing avonden in stille midweek dagen. Eerste stap: lokale wijnimporteur benaderen voor partnership.
+3. (C: Combine) Combineer pizza met wijn pairing avonden in stille midweek dagen. Eerste stap: lokale wijnimporteur benaderen voor partnership.
 
 **Combinatie idee:**
 Combineer Eliminate en Substitute: lanceer een "Vagavon Pizza Abonnement" met slechts drie pizza opties die wekelijks wisselen. Dit verlaagt voedselverspilling, verhoogt herhaalaankopen en maakt jouw pizzeria de wekelijkse vaste keuze in plaats van een toevallig moment.

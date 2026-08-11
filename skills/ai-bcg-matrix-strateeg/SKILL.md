@@ -123,10 +123,10 @@ Kwadrant: Dog
 Marktgroei: krimpend
 Relatief marktaandeel: laag
 Actie: Sunset het product binnen 6 maanden of plaats het in een niche met minimale support.
-Reden: Geen groei, geen positie. Het eet meer aandacht dte kiezoplevert.
+Reden: Geen groei, geen positie. Het eet meer aandacht dan het oplevert.
 
 PORTFOLIO ADVIES
-Je portfolio leunt zwaar op 1 Ster en mist een Cash Cow die de groei vte Product A kte financieren. Focus de komende 12 maanden op: 1) Product A blijven voeden, 2) Product B afstoten of opnieuw positioneren, 3) Product C sunsetten zodat tijd vrijkomt voor een nieuw Question Mark.
+Je portfolio leunt zwaar op 1 Ster en mist een Cash Cow die de groei van Product A kan financieren. Focus de komende 12 maanden op: 1) Product A blijven voeden, 2) Product B afstoten of opnieuw positioneren, 3) Product C sunsetten zodat tijd vrijkomt voor een nieuw Question Mark.
 
 VERVOLG VRAGEN
 - Welk nieuw product zou in een groeimarkt jouw volgende Question Mark kunnen worden?

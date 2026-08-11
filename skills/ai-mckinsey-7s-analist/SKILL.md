@@ -1,5 +1,5 @@
 ---
-name: AI McKinsey 7S Analist
+name: ai-mckinsey-7s-analist
 description: >
   Analyseert en diagnosticeert organisaties via het McKinsey 7S Framework.
   Gebruik wanneer je organisatie-alignment wil beoordelen, een verandertraject

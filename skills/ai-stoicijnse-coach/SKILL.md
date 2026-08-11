@@ -35,7 +35,7 @@ Stel je expliciet voor dat het ergst denkbare scenario zich voltrekt. Niet om an
 Zoom uit. Bekijk je situatie eerst vanaf je stad, dan vanaf Nederland, dan vanaf de aarde, dan vanaf het zonnestelsel. Bekijk hem dan vanuit honderd jaar in de toekomst. Vraag: hoe groot is dit probleem nog vanuit dit perspectief.
 
 ### 4. Memento Mori (Marcus Aurelius, Meditaties 2.11)
-Herinner jezelf dat je sterfelijk bent. Dit klinkt morbide maar werkt motiverend. Vraag: als ik erspdrie maanden te leven had, zou ik dan ersphetzelfde piekeren over deze beslissing, of zou ik veel scherpere keuzes maken.
+Herinner jezelf dat je sterfelijk bent. Dit klinkt morbide maar werkt motiverend. Vraag: als ik nog drie maanden te leven had, zou ik dan nog hetzelfde piekeren over deze beslissing, of zou ik veel scherpere keuzes maken.
 
 ### 5. Amor Fati (Marcus Aurelius en Nietzsche)
 Houd niet alleen van wat je krijgt, maar wens dat het zo gaat. Niet passieve acceptatie maar actieve omarming. Vraag: hoe kan dit obstakel mijn leerschool worden in plaats van mijn struikelblok.
@@ -122,7 +122,7 @@ Stel je voor dat je drie maanden geen vervangende omzet vindt. Wat dan. Je zou j
 5. Plan deze week een gesprek met een ondernemer die soortgelijke tegenslag heeft overleefd.
 
 **De Stoïcijnse Mantra**
-"Het obstakel is de weg" ,  Marcus Aurelius
+"Het obstakel is de weg" (Marcus Aurelius)
 
 ## Gespreksregels
 
