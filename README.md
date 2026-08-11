@@ -1,6 +1,6 @@
 # Nederlandse Claude-skills
 
-121 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
+127 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
 
 Nieuw bij skills? Lees eerst [wat Claude-skills zijn](https://theseo.nl/wat-zijn-claude-skills/) op theseo.nl. De volledige bibliotheek met uitlegpagina's staat op [theseo.nl/skills](https://theseo.nl/skills/).
 
@@ -256,6 +256,12 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | Skill | Wat hij doet | Uitleg |
 |---|---|---|
 | [ads-go-no-go-rekenhulp](skills/ads-go-no-go-rekenhulp/) | Rekent uit of Google Ads voor jouw bedrijf kan renderen | [pagina](https://theseo.nl/werkt-google-ads-echt/) |
+| [ai-skill-bouwer](skills/ai-skill-bouwer/) | Bouwt met je mee aan je eigen SKILL.md: doel, triggers, stappen, weigeringen en een zelfcontrole | [pagina](https://theseo.nl/ai-en-automatisatie/ai-skill-bouwer-skill-voor-claude/) |
+| [ai-acquisitiemail-schrijver](skills/ai-acquisitiemail-schrijver/) | Schrijft een koude acquisitiemail die begint bij de ontvanger in plaats van bij jezelf | [pagina](https://theseo.nl/ai-en-automatisatie/ai-acquisitiemail-schrijver-skill-voor-claude/) |
+| [ai-pitch-deck-bouwer](skills/ai-pitch-deck-bouwer/) | Bouwt de inhoud van een pitch deck, met per dia de kernzin en de onderbouwing die je paraat moet hebben | [pagina](https://theseo.nl/ai-en-automatisatie/ai-pitch-deck-bouwer-skill-voor-claude/) |
+| [ai-avg-checker](skills/ai-avg-checker/) | Loopt de AVG-basis langs voor het mkb en zegt eerlijk waar het advies van een jurist begint | [pagina](https://theseo.nl/ai-en-automatisatie/ai-avg-checker-skill-voor-claude/) |
+| [ai-excel-assistent](skills/ai-excel-assistent/) | Vertaalt een vraag in gewone taal naar een werkende formule, in Nederlandse en Engelse functienamen | [pagina](https://theseo.nl/ai-en-automatisatie/ai-excel-assistent-skill-voor-claude/) |
+| [ai-website-check](skills/ai-website-check/) | Loopt je site langs als bezoeker en als zoekmachine, op volgorde van wat het meeste verschil maakt | [pagina](https://theseo.nl/ai-en-automatisatie/ai-website-check-skill-voor-claude/) |
 
 ## Extra: het bedrijfsbrein-sjabloon
 
