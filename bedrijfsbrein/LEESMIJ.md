@@ -11,7 +11,8 @@ https://theseo.nl/bedrijfsbrein-sjabloon/
 
 ## Stap 1: invullen
 
-Open `bedrijfsbrein.md` in een teksteditor of in Kladblok. Elke sectie heeft
+Open `bedrijfsbrein.md` in een teksteditor: Kladblok op Windows, Teksteditor
+(TextEdit) op een Mac, of wat je zelf al gebruikt. Elke sectie heeft
 regels die met `> INVULLEN:` beginnen (wat er in die sectie hoort) en regels
 die met `> VOORBEELD:` beginnen (hoe het eruitziet als het af is, aan de hand
 van een verzonnen installatiebedrijf).

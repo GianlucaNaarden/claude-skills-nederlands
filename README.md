@@ -1,6 +1,6 @@
 # Nederlandse Claude-skills
 
-127 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
+139 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
 
 Nieuw bij skills? Lees eerst [wat Claude-skills zijn](https://theseo.nl/wat-zijn-claude-skills/) op theseo.nl. De volledige bibliotheek met uitlegpagina's staat op [theseo.nl/skills](https://theseo.nl/skills/).
 
@@ -44,7 +44,7 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 
 ## De skills
 
-93 denkkader-skills in dertien clusters, plus 27 praktijkskills uit de kennisbank van TheSEO. Elke skill heeft een eigen uitlegpagina met voorbeelden en een kant-en-klare zip.
+94 denkkader-skills in dertien clusters, plus 45 praktijkskills in acht clusters uit de kennisbank van TheSEO. Elke skill heeft een eigen uitlegpagina met voorbeelden en een kant-en-klare zip.
 
 ### Beslissen en risico
 
@@ -250,6 +250,8 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | [review-vraagmoment-planner](skills/review-vraagmoment-planner/) | Bepaalt het natuurlijke moment om een klant om een review te vragen | [pagina](https://theseo.nl/meer-google-reviews-krijgen/) |
 | [salon-review-en-post-schrijver](skills/salon-review-en-post-schrijver/) | Schrijft reviewreacties en profielposts voor kappers en salons | [pagina](https://theseo.nl/lokale-seo-voor-kappers-en-salons/) |
 | [whatsapp-reviewbericht-schrijver](skills/whatsapp-reviewbericht-schrijver/) | Schrijft een persoonlijk WhatsApp-reviewverzoek met directe reviewlink | [pagina](https://theseo.nl/google-review-vragen-via-whatsapp/) |
+| [lokale-seo-hoveniers](skills/lokale-seo-hoveniers/) | Draait de lokale SEO routine van een hoveniersbedrijf: seizoenskalender, posts en reviews | [pagina](https://theseo.nl/lokale-seo-voor-hoveniers/) |
+| [schilders-projectverslag-en-seizoensplanner](skills/schilders-projectverslag-en-seizoensplanner/) | Schrijft projectverslagen, profielposts en reviewreacties voor schilders- en klusbedrijven | [pagina](https://theseo.nl/lokale-seo-voor-schilders/) |
 
 ### Google Ads
 
@@ -262,6 +264,31 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | [ai-avg-checker](skills/ai-avg-checker/) | Loopt de AVG-basis langs voor het mkb en zegt eerlijk waar het advies van een jurist begint | [pagina](https://theseo.nl/ai-en-automatisatie/ai-avg-checker-skill-voor-claude/) |
 | [ai-excel-assistent](skills/ai-excel-assistent/) | Vertaalt een vraag in gewone taal naar een werkende formule, in Nederlandse en Engelse functienamen | [pagina](https://theseo.nl/ai-en-automatisatie/ai-excel-assistent-skill-voor-claude/) |
 | [ai-website-check](skills/ai-website-check/) | Loopt je site langs als bezoeker en als zoekmachine, op volgorde van wat het meeste verschil maakt | [pagina](https://theseo.nl/ai-en-automatisatie/ai-website-check-skill-voor-claude/) |
+| [google-ads-budget-check](skills/google-ads-budget-check/) | Rekent de break-even klikprijs en het maandbudget door voordat er een euro wordt uitgegeven | [pagina](https://theseo.nl/wat-kost-google-ads/) |
+| [seo-of-ads-volgordeplanner](skills/seo-of-ads-volgordeplanner/) | Bepaalt in welke volgorde SEO en Google Ads slim zijn, met een faseplan voor 90 dagen | [pagina](https://theseo.nl/seo-of-google-ads-eerst/) |
+
+### WordPress
+
+| Skill | Wat hij doet | Uitleg |
+|---|---|---|
+| [wordpress-onderhoudscheck](skills/wordpress-onderhoudscheck/) | Doorloopt updates, backups, inlogbeveiliging en monitoring en levert een onderhoudsritme | [pagina](https://theseo.nl/wordpress-onderhoud-en-beveiliging/) |
+| [wordpress-specialist-screening](skills/wordpress-specialist-screening/) | Stelt screeningsvragen op en beoordeelt offertes bij het inhuren van een WordPress specialist | [pagina](https://theseo.nl/wordpress-specialist-inhuren/) |
+
+### AI-workflows, geheugen en agentic commerce
+
+| Skill | Wat hij doet | Uitleg |
+|---|---|---|
+| [agentic-commerce-check](skills/agentic-commerce-check/) | Controleert of een site klaar is voor agentic commerce: catalogus, structured data, voorwaarden en transactieroute | [pagina](https://theseo.nl/agentic-commerce-google-ai-koopt-namens-je-klant/) |
+| [ai-geheugen-keuzehulp](skills/ai-geheugen-keuzehulp/) | Helpt kiezen tussen ingebouwd ChatGPT/Claude-geheugen, projecten of een gedeeld AI brein, met inrichtingschecklist | [pagina](https://theseo.nl/chatgpt-geheugen-of-ai-brein/) |
+| [sessie-geheugen](skills/sessie-geheugen/) | Onderhoudt een geheugenbestand zodat een volgende AI-sessie weet waar een vorige is gebleven | [pagina](https://theseo.nl/ai-geheugen-tussen-chats/) |
+
+### Model- en frameworkkiezers
+
+| Skill | Wat hij doet | Uitleg |
+|---|---|---|
+| [beslismodel-kiezer](skills/beslismodel-kiezer/) | Kiest het passende besluitvormingsmodel uit acht klassiekers en start het direct | [pagina](https://theseo.nl/besluitvormingsmodellen-voor-ondernemers/) |
+| [schrijfmodel-kiezer](skills/schrijfmodel-kiezer/) | Kiest het juiste schrijfmodel (AIDA, StoryBrand, SCQA en meer) en past het toe op je tekst | [pagina](https://theseo.nl/overtuigende-tekst-schrijven/) |
+| [strategie-model-kiezer](skills/strategie-model-kiezer/) | Kiest het passende strategiemodel uit elf klassiekers en begeleidt de eerste invulronde | [pagina](https://theseo.nl/strategie-framework-vergelijken/) |
 
 ## Extra: het bedrijfsbrein-sjabloon
 
