@@ -1,6 +1,6 @@
 # Nederlandse Claude-skills
 
-139 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
+143 gratis Nederlandstalige skills voor Claude en elke andere AI-assistent die de open Agent Skills-standaard volgt. Gebouwd door [TheSEO](https://theseo.nl/) en hier open source beschikbaar. Elke skill is een map met een `SKILL.md`: een denkkader, methode of werkwijze die je assistent aanleert zodra je hem installeert.
 
 Nieuw bij skills? Lees eerst [wat Claude-skills zijn](https://theseo.nl/wat-zijn-claude-skills/) op theseo.nl. De volledige bibliotheek met uitlegpagina's staat op [theseo.nl/skills](https://theseo.nl/skills/).
 
@@ -44,7 +44,7 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 
 ## De skills
 
-94 denkkader-skills in dertien clusters, plus 45 praktijkskills in acht clusters uit de kennisbank van TheSEO. Elke skill heeft een eigen uitlegpagina met voorbeelden en een kant-en-klare zip.
+94 denkkader-skills in dertien clusters, plus 49 praktijkskills in acht clusters uit de kennisbank van TheSEO. Elke skill heeft een eigen uitlegpagina met voorbeelden en een kant-en-klare zip.
 
 ### Beslissen en risico
 
@@ -252,6 +252,10 @@ Sinds december 2025 is Agent Skills een open standaard. Hetzelfde `SKILL.md`-bes
 | [whatsapp-reviewbericht-schrijver](skills/whatsapp-reviewbericht-schrijver/) | Schrijft een persoonlijk WhatsApp-reviewverzoek met directe reviewlink | [pagina](https://theseo.nl/google-review-vragen-via-whatsapp/) |
 | [lokale-seo-hoveniers](skills/lokale-seo-hoveniers/) | Draait de lokale SEO routine van een hoveniersbedrijf: seizoenskalender, posts en reviews | [pagina](https://theseo.nl/lokale-seo-voor-hoveniers/) |
 | [schilders-projectverslag-en-seizoensplanner](skills/schilders-projectverslag-en-seizoensplanner/) | Schrijft projectverslagen, profielposts en reviewreacties voor schilders- en klusbedrijven | [pagina](https://theseo.nl/lokale-seo-voor-schilders/) |
+| [lokale-seo-dakdekkers](skills/lokale-seo-dakdekkers/) | Draait de lokale SEO routine van een dakdekkersbedrijf: spoedklaar profiel, posts en reviews | [pagina](https://theseo.nl/lokale-seo-voor-dakdekkers/) |
+| [lokale-seo-schoonmaakbedrijven](skills/lokale-seo-schoonmaakbedrijven/) | Draait de lokale SEO routine van een schoonmaakbedrijf, gesplitst naar particulier en zakelijk | [pagina](https://theseo.nl/lokale-seo-voor-schoonmaakbedrijven/) |
+| [lokale-seo-tandartsen](skills/lokale-seo-tandartsen/) | Draait de lokale SEO routine van een tandartspraktijk binnen de regels die voor zorg gelden | [pagina](https://theseo.nl/lokale-seo-voor-tandartsen/) |
+| [lokale-seo-rijscholen](skills/lokale-seo-rijscholen/) | Draait de lokale SEO routine van een rijschool rond het slaagmoment | [pagina](https://theseo.nl/lokale-seo-voor-rijscholen/) |
 
 ### Google Ads
 
